@@ -1,35 +1,21 @@
 package com.avsemprize.ebay.callers;
 
-import com.avsemprize.ebay.interceptor.EbayInterceptor;
 import com.avsemprize.ebay.models.browse.itemsummarysearch.BrowseItemSummarySearch;
 import com.avsemprize.ebay.models.token.EbayToken;
-import com.avsemprize.ebay.services.EbayCatalogAPI;
+import com.avsemprize.ebay.services.EbayBrowseAPI;
 
-import okhttp3.OkHttpClient;
 import retrofit2.Call;
 import retrofit2.Retrofit;
-import retrofit2.converter.gson.GsonConverterFactory;
 
 import java.util.Map;
 
-public class EbayBrowserApiCaller {
-    public static final String VIEW_PUBLIC_DATA_SCOPE = "https://api.ebay.com/oauth/api_scope";
-    public static final String BASE_URL = "https://api.ebay.com/";
-    public static final String BASE_SANDBOX_URL = "https://api.sandbox.ebay.com/";
+public class EbayBrowser extends BaseCaller{
 
-    private EbayCatalogAPI catalogAPI;
 
-    public EbayBrowserApiCaller(EbayToken token, String baseUrl){
-        OkHttpClient client = new OkHttpClient.Builder()
-                .addInterceptor(new EbayInterceptor(token.getAccess_token()))
-                .build();
+    private final EbayBrowseAPI browseAPI;
 
-        Retrofit retrofit = new Retrofit.Builder()
-                .baseUrl(baseUrl)
-                .addConverterFactory(GsonConverterFactory.create())
-                .client(client)
-                .build();
-        catalogAPI = retrofit.create(EbayCatalogAPI.class);
+    public EbayBrowser(Retrofit retrofit){
+        this.browseAPI = retrofit.create(EbayBrowseAPI.class);
     }
 
     /**
@@ -237,17 +223,9 @@ public class EbayBrowserApiCaller {
                                                         String fieldGroups, Map<String, Object> compatibilityFilter,
                                                         String autoCorrect, String categoryIds, Map<String, Object> filter,
                                                         Map<String, Object> sort, String limit, String offset, Map<String, Object> aspectFilter,
-                                                        String epid) {
+                                                        String epid, EbayToken ebayToken) {
 
-            return catalogAPI.searchProducts(query, gtin, charityIds, fieldGroups, compatibilityFilter, autoCorrect, categoryIds, filter, sort, limit, offset, aspectFilter, epid);
+            String authToken = getAuthToken(ebayToken);
+            return browseAPI.searchProducts(authToken, query, gtin, charityIds, fieldGroups, compatibilityFilter, autoCorrect, categoryIds, filter, sort, limit, offset, aspectFilter, epid);
     }
-    /*
-    public Call makeCallWithToken(String accessToken){
-        return makeBaseCall(accessToken,"https://api.ebay.com/buy/browse/v1/item_summary/search");
-    }
-    public Call generateToken(){
-        return getToken("");
-    }
-
-     */
 }

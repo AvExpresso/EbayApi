@@ -31,7 +31,7 @@ public class EbayToken {
 
     @Override
     public String toString() {
-        return "EbayToken{" +
+        return "EbayAuth{" +
                 "access_token='" + access_token + '\'' +
                 ", expires_in=" + expires_in +
                 ", token_type='" + token_type + '\'' +

@@ -17,6 +17,7 @@ public interface EbayInventoryAPI {
     @Headers("Content-Type: application/json")
     @PUT("sell/inventory/v1/inventory_item/{sku}")
     Call<InventoryResponse> insertInventoryItem(
+            @Header("Authorization") String authHeader,
             @Path("sku") String sku,
             @Body InventoryItem item);
 
@@ -28,6 +29,6 @@ public interface EbayInventoryAPI {
      */
     @Headers("Content-Type: application/json")
     @POST("sell/inventory/v1/offer")
-    Call<InventoryResponse> createOffer(@Body EbayOffer offer);
+    Call<InventoryResponse> createOffer(@Header("Authorization") String authHeader, @Body EbayOffer offer);
 
 }
