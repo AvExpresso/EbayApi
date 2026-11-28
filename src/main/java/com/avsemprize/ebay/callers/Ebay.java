@@ -28,7 +28,7 @@ public class Ebay {
                 .addConverterFactory(GsonConverterFactory.create())
                 .client(client)
                 .build();
-        this.auth = new EbayAuth(config, config.getBaseUrl(), config.getDataScope() );
+        this.auth = new EbayAuth(retrofit);
         this.browser = new EbayBrowser(retrofit);
         this.inventory = new EbayInventory(retrofit);
         this.catalog = new EbayCatalog(retrofit);
