@@ -8,9 +8,9 @@ import lombok.Data;
 @Builder
 public class EbayConfig {
 
-    public static final String VIEW_SIGNED_IN_CATALOG_DATA = "https://api.ebay.com/oauth/api_scope/commerce.catalog.readonly";
     public static final String BASE_URL = "https://api.ebay.com/";
     public static final String BASE_SANDBOX_URL = "https://api.sandbox.ebay.com/";
+
 
     private final String clientId;
     private final String clientSecret;

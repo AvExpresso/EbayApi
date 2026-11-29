@@ -1,5 +1,6 @@
 package com.avsemprize.ebay.callers;
 
+import com.avsemprize.ebay.config.EbayConfig;
 import com.avsemprize.ebay.models.token.EbayToken;
 import com.avsemprize.ebay.services.EbayTokenAPI;
 import okhttp3.HttpUrl;
@@ -15,19 +16,23 @@ import java.util.Base64;
 
 
 public class EbayAuth extends BaseCaller{
-    public static final String VIEW_PUBLIC_DATA_SCOPE = "https://api.ebay.com/oauth/api_scope";
+    public static final String PRODUCTION_AUTH_URL = "https://auth.ebay.com/oauth2/authorize";
+    public static final String SANDBOX_AUTH_URL = "https://auth.sandbox.ebay.com/oauth2/authorize";
+
+    private final EbayConfig config;
     private EbayTokenAPI ebayTokenAPI;
 
-    public EbayAuth(Retrofit retrofit){
+    public EbayAuth(Retrofit retrofit, EbayConfig config){
+        this.config = config;
         ebayTokenAPI = retrofit.create(EbayTokenAPI.class);
     }
 
-    public EbayToken getToken(String clientId, String clientSecret, String grantType, String scopes, String refreshToken, String authCode, String redirectURI){
+    public EbayToken getToken(String clientId, String clientSecret, String grantType, String scopes, String refreshToken, String authCode){
         try {
             String credentials = clientId + ":" + clientSecret;
             String encodedCredentials = Base64.getEncoder().encodeToString(credentials.getBytes());
             String authHeader = "Basic " + encodedCredentials;
-            Call<EbayToken> call = ebayTokenAPI.getToken(authHeader, grantType, scopes, refreshToken, authCode, redirectURI);
+            Call<EbayToken> call = ebayTokenAPI.getToken(authHeader, grantType, scopes, refreshToken, authCode, this.config.getRedirectURL());
             Response<EbayToken> response = call.execute();
             if(response.isSuccessful()) return response.body();
             return null;
@@ -37,11 +42,11 @@ public class EbayAuth extends BaseCaller{
         }
     }
     public EbayToken getAppToken(String clientId, String clientSecret, String scopes){
-        return getToken(clientId, clientSecret, "client_credentials", scopes, null, null, null);
+        return getToken(clientId, clientSecret, "client_credentials", scopes, null, null);
     }
 
     public EbayToken refreshAppToken(String clientId, String clientSecret, String refreshToken){
-       return getToken(clientId, clientSecret, "refresh_token", null, refreshToken, null, null);
+       return getToken(clientId, clientSecret, "refresh_token", null, refreshToken, null);
     }
     public HttpUrl buildConsentUrl(String authURL, String clientId, String scopes, String state, String redirectURI) {
 

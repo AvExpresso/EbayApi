@@ -6,6 +6,8 @@ import com.avsemprize.ebay.models.inventory.offer.EbayOffer;
 import retrofit2.Call;
 import retrofit2.http.*;
 
+import java.util.Map;
+
 public interface EbayInventoryAPI {
     /**
      * Create or replace an inventory item.
@@ -31,4 +33,16 @@ public interface EbayInventoryAPI {
     @POST("sell/inventory/v1/offer")
     Call<InventoryResponse> createOffer(@Header("Authorization") String authHeader, @Body EbayOffer offer);
 
+    /**
+     *  Publishes post to ebay
+     * @param authHeader
+     * @param offerId
+     * @param body no body is needed
+     * @return
+     */
+    @Headers("Content-Type: application/json")
+    @POST("sell/inventory/v1/offer/{offerId}/publish")
+    Call<Map<String, Object>> publishOffer(@Header("Authorization") String authHeader,
+                           @Path("offerId") String offerId,
+                           @Body Object body);
 }

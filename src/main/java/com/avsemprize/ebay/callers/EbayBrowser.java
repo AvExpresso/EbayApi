@@ -11,6 +11,7 @@ import java.util.Map;
 
 public class EbayBrowser extends BaseCaller{
 
+    public static final String BROWSER_API_SCOPE = "https://api.ebay.com/oauth/api_scope";
 
     private final EbayBrowseAPI browseAPI;
 

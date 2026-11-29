@@ -10,7 +10,7 @@ import retrofit2.Retrofit;
 import java.util.Map;
 
 public class EbayCatalog extends BaseCaller {
-
+    public static final String CATALOG_API_SCOPE = "https://api.ebay.com/oauth/api_scope/commerce.catalog.readonly https://api.ebay.com/oauth/api_scope/sell.inventory";
     private final EbayCatalogAPI catalogAPI;
 
     public EbayCatalog(Retrofit retrofit){
