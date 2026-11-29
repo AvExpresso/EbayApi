@@ -22,32 +22,25 @@
   </distributionManagement>
 
   <dependencies>
-    <!-- https://mvnrepository.com/artifact/com.squareup.retrofit2/retrofit -->
+    <!-- Source: https://mvnrepository.com/artifact/com.squareup.retrofit2/retrofit -->
     <dependency>
       <groupId>com.squareup.retrofit2</groupId>
       <artifactId>retrofit</artifactId>
-      <version>2.9.0</version>
+      <version>3.0.0</version>
     </dependency>
-
     <dependency>
       <groupId>com.squareup.okio</groupId>
       <artifactId>okio</artifactId>
       <version>3.9.1</version> <!-- Replace with a version compatible with your OkHttp -->
     </dependency>
 
-    <!-- https://mvnrepository.com/artifact/com.squareup.retrofit2/converter-gson -->
+    <!-- Source: https://mvnrepository.com/artifact/com.squareup.retrofit2/converter-jackson -->
     <dependency>
       <groupId>com.squareup.retrofit2</groupId>
-      <artifactId>converter-gson</artifactId>
-      <version>2.9.0</version>
+      <artifactId>converter-jackson</artifactId>
+      <version>3.0.0</version>
     </dependency>
 
-    <!-- https://mvnrepository.com/artifact/com.google.code.gson/gson -->
-    <dependency>
-      <groupId>com.google.code.gson</groupId>
-      <artifactId>gson</artifactId>
-      <version>2.10.1</version>
-    </dependency>
 
     <!-- https://mvnrepository.com/artifact/org.projectlombok/lombok -->
     <dependency>
@@ -65,6 +58,7 @@
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-compiler-plugin</artifactId>
+        <version>3.8.1</version> <!-- Add this line -->
         <configuration>
           <source>8</source>
           <target>8</target>

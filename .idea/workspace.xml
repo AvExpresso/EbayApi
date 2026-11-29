@@ -4,15 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="03a83f6c-a5e1-4891-a172-dee60575b4c9" name="Changes" comment="updated auth setup structure">
+    <list default="true" id="03a83f6c-a5e1-4891-a172-dee60575b4c9" name="Changes" comment="added publish listing endpoint">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/avsemprize/ebay/callers/EbayAuth.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/avsemprize/ebay/callers/EbayAuth.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/avsemprize/ebay/callers/EbayBrowser.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/avsemprize/ebay/callers/EbayBrowser.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/avsemprize/ebay/callers/EbayCatalog.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/avsemprize/ebay/callers/EbayCatalog.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/avsemprize/ebay/callers/EbayInventory.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/avsemprize/ebay/callers/EbayInventory.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/avsemprize/ebay/config/EbayConfig.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/avsemprize/ebay/config/EbayConfig.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/avsemprize/ebay/services/EbayInventoryAPI.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/avsemprize/ebay/services/EbayInventoryAPI.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -144,7 +138,15 @@
       <option name="project" value="LOCAL" />
       <updated>1795876729596</updated>
     </task>
-    <option name="localTasksCounter" value="8" />
+    <task id="LOCAL-00008" summary="added publish listing endpoint">
+      <option name="closed" value="true" />
+      <created>1795965545682</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1795965545682</updated>
+    </task>
+    <option name="localTasksCounter" value="9" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
@@ -155,7 +157,8 @@
     <MESSAGE value="added ebay inventory api w offers endpoint" />
     <MESSAGE value="updated service structure" />
     <MESSAGE value="updated auth setup structure" />
-    <option name="LAST_COMMIT_MESSAGE" value="updated auth setup structure" />
+    <MESSAGE value="added publish listing endpoint" />
+    <option name="LAST_COMMIT_MESSAGE" value="added publish listing endpoint" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
