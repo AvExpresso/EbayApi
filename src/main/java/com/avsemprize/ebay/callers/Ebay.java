@@ -5,7 +5,7 @@ import lombok.Builder;
 import lombok.Data;
 import okhttp3.OkHttpClient;
 import retrofit2.Retrofit;
-import retrofit2.converter.gson.GsonConverterFactory;
+import retrofit2.converter.jackson.JacksonConverterFactory;
 
 @Data
 
@@ -25,10 +25,10 @@ public class Ebay {
 
         Retrofit retrofit = new Retrofit.Builder()
                 .baseUrl(config.getBaseUrl())
-                .addConverterFactory(GsonConverterFactory.create())
+                .addConverterFactory(JacksonConverterFactory.create())
                 .client(client)
                 .build();
-        this.auth = new EbayAuth(retrofit);
+        this.auth = new EbayAuth(retrofit, config);
         this.browser = new EbayBrowser(retrofit);
         this.inventory = new EbayInventory(retrofit);
         this.catalog = new EbayCatalog(retrofit);
