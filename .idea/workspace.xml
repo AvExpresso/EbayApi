@@ -4,13 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="03a83f6c-a5e1-4891-a172-dee60575b4c9" name="Changes" comment="fixed gson bug">
-      <change afterPath="$PROJECT_DIR$/src/main/java/com/avsemprize/ebay/models/inventory/inventoryitem/OfferResponse.java" afterDir="false" />
+    <list default="true" id="03a83f6c-a5e1-4891-a172-dee60575b4c9" name="Changes" comment="added OfferResponse for offer creation">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/avsemprize/ebay/callers/EbayInventory.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/avsemprize/ebay/callers/EbayInventory.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/avsemprize/ebay/models/inventory/inventoryitem/InventoryResponse.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/avsemprize/ebay/models/inventory/inventoryitem/InventoryResponse.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/avsemprize/ebay/models/inventory/inventoryitem/Warning.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/avsemprize/ebay/models/inventory/inventoryitem/Warning.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/main/java/com/avsemprize/ebay/services/EbayInventoryAPI.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/avsemprize/ebay/services/EbayInventoryAPI.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/avsemprize/ebay/models/inventory/inventoryitem/OfferResponse.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/avsemprize/ebay/models/inventory/inventoryitem/OfferResponse.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -174,7 +170,15 @@
       <option name="project" value="LOCAL" />
       <updated>1795967238329</updated>
     </task>
-    <option name="localTasksCounter" value="12" />
+    <task id="LOCAL-00012" summary="added OfferResponse for offer creation">
+      <option name="closed" value="true" />
+      <created>1796139680003</created>
+      <option name="number" value="00012" />
+      <option name="presentableId" value="LOCAL-00012" />
+      <option name="project" value="LOCAL" />
+      <updated>1796139680003</updated>
+    </task>
+    <option name="localTasksCounter" value="13" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
@@ -188,7 +192,8 @@
     <MESSAGE value="added publish listing endpoint" />
     <MESSAGE value="using jackson convertor factory" />
     <MESSAGE value="fixed gson bug" />
-    <option name="LAST_COMMIT_MESSAGE" value="fixed gson bug" />
+    <MESSAGE value="added OfferResponse for offer creation" />
+    <option name="LAST_COMMIT_MESSAGE" value="added OfferResponse for offer creation" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />
