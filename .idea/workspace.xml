@@ -4,8 +4,13 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="03a83f6c-a5e1-4891-a172-dee60575b4c9" name="Changes" comment="using jackson convertor factory">
-      <change beforePath="$PROJECT_DIR$/pom.xml" beforeDir="false" afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+    <list default="true" id="03a83f6c-a5e1-4891-a172-dee60575b4c9" name="Changes" comment="fixed gson bug">
+      <change afterPath="$PROJECT_DIR$/src/main/java/com/avsemprize/ebay/models/inventory/inventoryitem/OfferResponse.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/avsemprize/ebay/callers/EbayInventory.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/avsemprize/ebay/callers/EbayInventory.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/avsemprize/ebay/models/inventory/inventoryitem/InventoryResponse.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/avsemprize/ebay/models/inventory/inventoryitem/InventoryResponse.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/avsemprize/ebay/models/inventory/inventoryitem/Warning.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/avsemprize/ebay/models/inventory/inventoryitem/Warning.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/com/avsemprize/ebay/services/EbayInventoryAPI.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/com/avsemprize/ebay/services/EbayInventoryAPI.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -161,7 +166,15 @@
       <option name="project" value="LOCAL" />
       <updated>1795966938302</updated>
     </task>
-    <option name="localTasksCounter" value="11" />
+    <task id="LOCAL-00011" summary="fixed gson bug">
+      <option name="closed" value="true" />
+      <created>1795967238329</created>
+      <option name="number" value="00011" />
+      <option name="presentableId" value="LOCAL-00011" />
+      <option name="project" value="LOCAL" />
+      <updated>1795967238329</updated>
+    </task>
+    <option name="localTasksCounter" value="12" />
     <servers />
   </component>
   <component name="VcsManagerConfiguration">
@@ -174,7 +187,8 @@
     <MESSAGE value="updated auth setup structure" />
     <MESSAGE value="added publish listing endpoint" />
     <MESSAGE value="using jackson convertor factory" />
-    <option name="LAST_COMMIT_MESSAGE" value="using jackson convertor factory" />
+    <MESSAGE value="fixed gson bug" />
+    <option name="LAST_COMMIT_MESSAGE" value="fixed gson bug" />
   </component>
   <component name="XSLT-Support.FileAssociations.UIState">
     <expand />

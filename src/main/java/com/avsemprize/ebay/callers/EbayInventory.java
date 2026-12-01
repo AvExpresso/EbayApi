@@ -2,6 +2,7 @@ package com.avsemprize.ebay.callers;
 
 import com.avsemprize.ebay.models.inventory.inventoryitem.InventoryItem;
 import com.avsemprize.ebay.models.inventory.inventoryitem.InventoryResponse;
+import com.avsemprize.ebay.models.inventory.inventoryitem.OfferResponse;
 import com.avsemprize.ebay.models.inventory.offer.EbayOffer;
 import com.avsemprize.ebay.models.token.EbayToken;
 import com.avsemprize.ebay.services.EbayInventoryAPI;
@@ -22,7 +23,7 @@ public class EbayInventory extends BaseCaller{
         String authToken = getAuthToken(token);
         return inventoryAPI.insertInventoryItem(authToken, sku, item);
     }
-    public Call<InventoryResponse> createOffer(EbayOffer offer, EbayToken token){
+    public Call<OfferResponse> createOffer(EbayOffer offer, EbayToken token){
         String authToken = getAuthToken(token);
         return inventoryAPI.createOffer(authToken, offer);
     }

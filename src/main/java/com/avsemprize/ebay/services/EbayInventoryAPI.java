@@ -2,6 +2,7 @@ package com.avsemprize.ebay.services;
 
 import com.avsemprize.ebay.models.inventory.inventoryitem.InventoryItem;
 import com.avsemprize.ebay.models.inventory.inventoryitem.InventoryResponse;
+import com.avsemprize.ebay.models.inventory.inventoryitem.OfferResponse;
 import com.avsemprize.ebay.models.inventory.offer.EbayOffer;
 import retrofit2.Call;
 import retrofit2.http.*;
@@ -31,7 +32,7 @@ public interface EbayInventoryAPI {
      */
     @Headers("Content-Type: application/json")
     @POST("sell/inventory/v1/offer")
-    Call<InventoryResponse> createOffer(@Header("Authorization") String authHeader, @Body EbayOffer offer);
+    Call<OfferResponse> createOffer(@Header("Authorization") String authHeader, @Body EbayOffer offer);
 
     /**
      *  Publishes post to ebay
